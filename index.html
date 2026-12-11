@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bestiario · The Careless Journey</title>
+<meta name="theme-color" content="#0b0a06">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<header class="testa">
+  <div class="testa-in">
+    <div class="sopra">The Careless Journey</div>
+    <h1>Bestiario</h1>
+    <p class="sotto">I Behemoth delle Isole Frantumate: parti da rompere e bottino.</p>
+    <nav class="siti" aria-label="Gli altri siti della campagna">
+      <a class="sito s-terra" href="https://zzago-dm.github.io/careless-journey/" target="_blank" rel="noopener">🌍 Sito della campagna</a>
+      <a class="sito s-radiante" href="https://zzago-dm.github.io/Manuale-Cacciatore/Manuale_dello_slayer.pdf" target="_blank" rel="noopener">📖 Manuale</a>
+      <a class="sito s-oscuro" href="https://zzago-dm.github.io/tcj-schede/" target="_blank" rel="noopener">📜 Scheda</a>
+      <a class="sito s-glaciale" href="https://zzago-dm.github.io/tcj-traduttore/" target="_blank" rel="noopener">🗝 Traduttore</a>
+      <a class="sito s-ardente" href="https://www.owlbear.rodeo/room/jrCXLMk2u9Yz/The%20Faint%20Maker" target="_blank" rel="noopener">⚔ Owlbear</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="barra" id="barra">
+    <div class="cerca-riga">
+      <input type="search" id="cerca" placeholder="Cerca Behemoth o materiale…" aria-label="Cerca" autocomplete="off">
+      <span class="conta" id="conta"></span>
+    </div>
+    <div class="filtri" role="group" aria-label="Aether">
+      <button type="button" class="ch on" data-f="ae" data-v="">Tutti gli Aether</button>
+      <button type="button" class="ch" data-f="ae" data-v="glaciale">❄ Glaciale</button>
+      <button type="button" class="ch" data-f="ae" data-v="ardente">🔥 Ardente</button>
+      <button type="button" class="ch" data-f="ae" data-v="folgorante">⚡ Folgorante</button>
+      <button type="button" class="ch" data-f="ae" data-v="terrestre">🌍 Terrestre</button>
+      <button type="button" class="ch" data-f="ae" data-v="radiante">✨ Radiante</button>
+      <button type="button" class="ch" data-f="ae" data-v="oscuro">🌑 Oscuro</button>
+      <button type="button" class="ch" data-f="ae" data-v="neutro">◆ Neutro</button>
+    </div>
+    <div class="filtri" role="group" aria-label="Categoria e taglia">
+      <button type="button" class="ch on" data-f="cat" data-v="">Tutte le categorie</button>
+      <button type="button" class="ch" data-f="cat" data-v="classico">Classici</button>
+      <button type="button" class="ch" data-f="cat" data-v="variante">Varianti</button>
+      <button type="button" class="ch" data-f="cat" data-v="anomalo">Anomali</button>
+      <button type="button" class="ch" data-f="cat" data-v="leggendario">Leggendari</button>
+      <button type="button" class="ch" data-f="cat" data-v="evoluto">Evoluti</button>
+      <button type="button" class="ch" data-f="cat" data-v="nuovo">Nuove aggiunte</button>
+      <select id="taglia" aria-label="Taglia"><option value="">Ogni taglia</option></select>
+    </div>
+  </div>
+
+  <div class="griglia" id="griglia" aria-live="polite"></div>
+  <p class="vuoto" id="vuoto" hidden>Nessun Behemoth corrisponde alla ricerca.</p>
+  <p class="stato" id="stato">Caricamento del bestiario…</p>
+</main>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="s-nome" hidden>
+  <div class="scheda" id="scheda">
+    <button type="button" class="chiudi" id="chiudi" aria-label="Chiudi la scheda">✕</button>
+    <div class="s-foto" id="s-foto"><img id="s-img" alt="" decoding="async"><span class="s-ini" id="s-ini"></span></div>
+    <div class="s-testo">
+      <div class="s-ruolo" id="s-ruolo"></div>
+      <h2 class="s-nome" id="s-nome"></h2>
+      <div class="s-tag" id="s-tag"></div>
+      <div id="s-corpo"></div>
+    </div>
+    <div class="s-nav"><button type="button" id="prec">‹ Precedente</button><span id="pos"></span><button type="button" id="succ">Successivo ›</button></div>
+  </div>
+</div>
+
+<script src="bestiario.js"></script>
+</body>
+</html>
