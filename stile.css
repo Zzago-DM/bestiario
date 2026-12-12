@@ -20,7 +20,9 @@ h1{font-family:"Cinzel Decorative","Cinzel",serif;font-size:clamp(2.2rem,7vw,3.6
   text-shadow:0 0 18px rgba(var(--fol-rgb),.35),0 0 2px rgba(var(--fol-rgb),.6);letter-spacing:.04em}
 .sotto{margin:0 auto 1.3rem;color:var(--text2);font-style:italic;max-width:46ch}
 
-/* pulsanti degli altri siti (stessi colori degli altri siti) */
+/* pulsanti degli altri siti: stessi colori dell'entrata del sito della campagna (sito completo oro intenso) */
+.s-oro{color:#f5b335;border-color:rgba(233,164,28,.7);background:rgba(233,164,28,.08)}.s-oro:hover{background:#e9a41c;color:#1a1204}
+.s-fulmine{color:#1a1604;background:var(--fol);border-color:var(--fol);cursor:default}
 .siti{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
 .sito{font-family:"Cinzel",serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
   padding:.55rem .95rem;border:1px solid;border-radius:2px;transition:background .25s,color .25s,box-shadow .25s;white-space:nowrap}
@@ -106,7 +108,7 @@ main{max-width:1180px;margin:0 auto;padding:0 1rem 4rem}
   body{font-size:16px}
   .testa{padding-top:1.8rem}
   .siti{display:grid;grid-template-columns:1fr 1fr}
-  .siti .s-terra{grid-column:1/-1}
+  .siti .s-oro{grid-column:1/-1}
   .griglia{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:.6rem}
   .ov{padding:0;align-items:stretch}
   .scheda{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;max-height:100vh;max-height:100dvh;border-radius:0;border:none}
