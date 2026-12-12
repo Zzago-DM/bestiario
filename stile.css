@@ -14,28 +14,16 @@ button,input,select{font:inherit;color:inherit}
 a{color:inherit}
 
 /* testata */
-.testa{padding:2.6rem 1.2rem 1.4rem;text-align:center;border-bottom:1px solid var(--bordo)}
+.testa{padding:3rem 1.2rem 1.4rem;text-align:center;border-bottom:1px solid var(--bordo)}
 .sopra{font-family:"Cinzel",serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--fol3)}
 h1{font-family:"Cinzel Decorative","Cinzel",serif;font-size:clamp(2.2rem,7vw,3.6rem);margin:.3rem 0 .2rem;color:var(--fol);
   text-shadow:0 0 18px rgba(var(--fol-rgb),.35),0 0 2px rgba(var(--fol-rgb),.6);letter-spacing:.04em}
 .sotto{margin:0 auto 1.3rem;color:var(--text2);font-style:italic;max-width:46ch}
 
-/* pulsanti degli altri siti: stessi colori dell'entrata del sito della campagna (sito completo oro intenso) */
-.s-oro{color:#f5b335;border-color:rgba(233,164,28,.7);background:rgba(233,164,28,.08)}.s-oro:hover{background:#e9a41c;color:#1a1204}
-.s-fulmine{color:#1a1604;background:var(--fol);border-color:var(--fol);cursor:default}
-.siti{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
-.sito{font-family:"Cinzel",serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
-  padding:.55rem .95rem;border:1px solid;border-radius:2px;transition:background .25s,color .25s,box-shadow .25s;white-space:nowrap}
-.s-terra{color:#8fd07f;border-color:rgba(74,150,64,.6)}.s-terra:hover{background:var(--terrestre);color:var(--bg)}
-.s-radiante{color:#ead9ff;border-color:rgba(212,168,255,.7)}.s-radiante:hover{background:var(--radiante);color:#1a1226}
-.s-oscuro{color:#c9b3ff;border-color:rgba(136,96,208,.6)}.s-oscuro:hover{background:#6a3fbf;color:#fff}
-.s-glaciale{color:var(--glaciale);border-color:rgba(126,200,227,.5)}.s-glaciale:hover{background:var(--glaciale);color:var(--bg)}
-.s-ardente{color:#ff8a5c;border-color:rgba(224,90,32,.6)}.s-ardente:hover{background:var(--ardente);color:#1a0904}
-
 /* barra di ricerca e filtri, resta in cima mentre si scorre */
 main{max-width:1180px;margin:0 auto;padding:0 1rem 4rem}
 .barra{position:sticky;top:0;z-index:5;background:rgba(11,10,6,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
-  padding:.9rem 0 .7rem;border-bottom:1px solid var(--bordo);margin-bottom:1.2rem}
+  padding:2.1rem 0 .7rem;border-bottom:1px solid var(--bordo);margin-bottom:1.2rem}
 .cerca-riga{display:flex;gap:.8rem;align-items:center;margin-bottom:.6rem}
 #cerca{flex:1;min-width:0;background:var(--bg2);border:1px solid var(--bordo);border-radius:6px;padding:.6rem .85rem;font-size:1rem;outline:none}
 #cerca:focus{border-color:var(--fol3);box-shadow:0 0 0 3px rgba(var(--fol-rgb),.12)}
@@ -107,8 +95,6 @@ main{max-width:1180px;margin:0 auto;padding:0 1rem 4rem}
 @media (max-width:680px){
   body{font-size:16px}
   .testa{padding-top:1.8rem}
-  .siti{display:grid;grid-template-columns:1fr 1fr}
-  .siti .s-oro{grid-column:1/-1}
   .griglia{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:.6rem}
   .ov{padding:0;align-items:stretch}
   .scheda{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;max-height:100vh;max-height:100dvh;border-radius:0;border:none}
