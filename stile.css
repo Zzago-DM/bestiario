@@ -22,7 +22,7 @@ h1{font-family:"Cinzel Decorative","Cinzel",serif;font-size:clamp(2.2rem,7vw,3.6
 
 /* barra di ricerca e filtri, resta in cima mentre si scorre */
 main{max-width:1180px;margin:0 auto;padding:0 1rem 4rem}
-.barra{position:sticky;top:0;z-index:5;background:rgba(11,10,6,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+.barra{position:sticky;top:0;z-index:5;background:rgba(11,10,6,.97);
   padding:2.1rem 0 .7rem;border-bottom:1px solid var(--bordo);margin-bottom:1.2rem}
 .cerca-riga{display:flex;gap:.8rem;align-items:center;margin-bottom:.6rem}
 #cerca{flex:1;min-width:0;background:var(--bg2);border:1px solid var(--bordo);border-radius:6px;padding:.6rem .85rem;font-size:1rem;outline:none}
