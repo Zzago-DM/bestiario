@@ -17,6 +17,8 @@
 *{box-sizing:border-box}
 /* overscroll-behavior-x: strisciando di lato (schede, fila dei filtri) il browser non deve «tornare indietro» */
 html{-webkit-text-size-adjust:100%;overscroll-behavior-x:none}
+/* barre di scorrimento scure (su PC erano bianche): vale per la pagina, i filtri e la scheda */
+html{color-scheme:dark;scrollbar-color:#6e6018 var(--bg)}
 body{position:relative;overscroll-behavior-x:none;margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:17px;line-height:1.5}
 /* luce in cima alla pagina. Non usare background-attachment:fixed: sui PC vecchi ridisegna tutto a ogni movimento (da 60 a 6 immagini al secondo) */
 body::before{content:"";position:absolute;top:0;left:0;right:0;height:100vh;z-index:-1;pointer-events:none;
