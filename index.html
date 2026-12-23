@@ -8,10 +8,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bestiario · The Careless Journey</title>
 <meta name="theme-color" content="#0b0a06">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stile.css">
+<!-- i dati partono subito, insieme allo stile: sono gli stessi file dell'elenco FILE in bestiario.js -->
+<link rel="preload" as="script" href="https://zzago-dm.github.io/careless-journey/dati/behemoth.js">
+<link rel="preload" as="script" href="https://zzago-dm.github.io/careless-journey/dati/plancia.js">
+<link rel="preload" as="script" href="https://zzago-dm.github.io/careless-journey/dati/behemoth-combattimento.js">
+<link rel="preload" as="script" href="https://zzago-dm.github.io/careless-journey/js/beh-scheda-dati.js">
+<link rel="stylesheet" href="stile.css?v=2">
 </head>
 <body>
 
@@ -24,11 +26,14 @@
 </header>
 
 <main>
-  <div class="barra" id="barra">
+  <!-- la ricerca resta sempre in cima; i filtri si nascondono scorrendo in giù e tornano scorrendo in su -->
+  <div class="cima" id="cima">
     <div class="cerca-riga">
       <input type="search" id="cerca" placeholder="Cerca Behemoth o materiale…" aria-label="Cerca" autocomplete="off">
       <span class="conta" id="conta"></span>
     </div>
+  </div>
+  <div class="scelte" id="scelte">
     <div class="filtri" role="group" aria-label="Aether">
       <button type="button" class="ch on" data-f="ae" data-v="">Tutti gli Aether</button>
       <button type="button" class="ch" data-f="ae" data-v="glaciale">❄ Glaciale</button>
@@ -70,7 +75,7 @@
   </div>
 </div>
 
-<script src="bestiario.js"></script>
+<script src="bestiario.js?v=2"></script>
 <!-- menu dei siti della campagna (unico, sta nel sito completo) -->
 <script src="https://zzago-dm.github.io/careless-journey/js/siti-menu.js" defer></script>
 </body>
